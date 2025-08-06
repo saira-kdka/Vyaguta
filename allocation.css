@@ -1,5 +1,4 @@
 /* --- Allocation Card Styles --- */
-/* --- Allocation Card Styles --- */
 .allocation-card .allocation-header-buttons {
     display: flex;
     border: 1px solid var(--grey-20);
@@ -74,7 +73,7 @@
 
 .allocation-card .progress-label-small {
     font-size: 12px; /* Font size for 'hrs/week' */
-    color: var(--mid-grey);
+    color: var(--mid-grey); /* Matched image color */
     font-weight: 500;
 }
 
@@ -180,15 +179,16 @@
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
 }
 
-/* Allocation Stats Grid */
+/* Allocation Stats Layout (using Flexbox instead of Grid) */
 .allocation-stats-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr); /* Creates exactly 3 equal columns */
-    gap: var(--spacing-md);
+    display: flex; /* Changed from grid to flex */
+    flex-wrap: wrap; /* Allows items to wrap to the next line */
+    justify-content: space-between; /* Distributes items evenly with space between */
+    gap: var(--spacing-md); /* Space between items */
     padding-top: var(--spacing-lg);
     padding-bottom: var(--spacing-lg);
-    border-top: 1px solid var(--grey-20); /* Top border for separation */
-    border-bottom: 1px solid var(--grey-20); /* Bottom border for separation */
+    border-top: 1px solid var(--grey-20);
+    border-bottom: 1px solid var(--grey-20);
     margin-top: var(--spacing-lg);
     margin-bottom: var(--spacing-lg);
 }
@@ -196,18 +196,21 @@
 .allocation-stats-grid .stat-box {
     display: flex;
     flex-direction: column;
-    align-items: flex-start; /* Aligns text to the left within each stat box */
+    align-items: flex-start;
     gap: var(--spacing-xs);
+    /* Calculate width to fit 3 items per row with gaps */
+    flex: 1 1 calc(33.33% - (2 * var(--spacing-md) / 3)); /* flex-grow, flex-shrink, flex-basis */
+    min-width: 100px; /* Ensure minimum width for smaller screens */
 }
 
 .allocation-stats-grid .stat-value {
-    font-size: var(--font-size-xxl); /* Large font for the numerical values */
+    font-size: var(--font-size-xxl);
     font-weight: 600;
     color: var(--text-color-heading);
 }
 
 .allocation-stats-grid .stat-value.red-text {
-    color: var(--red-text-allocation); /* Specific red color for '214' */
+    color: var(--red-text-allocation);
 }
 
 .allocation-stats-grid .stat-label {
@@ -234,29 +237,33 @@
     text-decoration: underline;
 }
 
-/* Attendance Metrics Grid */
+/* Attendance Metrics Layout (using Flexbox instead of Grid) */
 .attendance-metrics-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr); /* Creates exactly 4 equal columns */
-    gap: var(--spacing-md);
-    padding-bottom: var(--spacing-md);
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+    gap: var(--spacing-xs);
+    /* padding: var(--spacing-md); */
+    border-radius: var(--border-radius-md);
+    flex: 1 1 calc(25% - (3 * var(--spacing-md) / 4));
 }
 
 .attendance-metrics-grid .metric-box {
     display: flex;
     flex-direction: column;
-    align-items: center; /* Centers content horizontally within each metric box */
+    align-items: center;
     gap: var(--spacing-xs);
-    padding: var(--spacing-md);
-    border: 1px solid var(--grey-15);
+    /* border: 1px solid var(--grey-15); */
     border-radius: var(--border-radius-md);
     background-color: var(--grey-5);
+    /* Calculate width to fit 4 items per row with gaps */
+    flex: 1 1 calc(25% - (3 * var(--spacing-md) / 4)); /* flex-grow, flex-shrink, flex-basis */
 }
 
 .attendance-metrics-grid .metric-icon {
     width: 24px;
     height: 24px;
-    color: var(--dark-grey); /* Default icon color */
+    color: var(--dark-grey);
 }
 
 .attendance-metrics-grid .metric-value {

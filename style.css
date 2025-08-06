@@ -17,6 +17,11 @@
     --red: #F44336;
     --green: #2ECC71;
 
+    /* New colors for allocation bullets and specific text */
+    --bullet-green: #4CAF50;
+    --bullet-blue: #2E4BC6;
+    --red-text-allocation: #F44336; /* Specific red for the "214" stat */
+
     --font-size-xs: 10px;
     --font-size-sm: 12px;
     --font-size-md: 14px;
@@ -64,9 +69,9 @@ body {
 }
 
 .content-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--spacing-xl);
+    display: flex; /* Changed to flex */
+    flex-wrap: wrap; /* Allows cards to wrap to the next line */
+    gap: var(--spacing-xl); /* Space between cards */
 }
 
 h1 { font-size: var(--font-size-xxxl); font-weight: 600; }
@@ -86,7 +91,7 @@ p {
     background-color: var(--white);
     border-radius: var(--border-radius-md);
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    margin-bottom: 20px;
+    margin-bottom: 20px; /* Still useful for vertical spacing */
 }
 
 .card-header {
@@ -101,17 +106,6 @@ p {
 .card-body {
     padding: var(--spacing-md);
 }
-
-.footer-text-container{
-    display:flex;
-    justify-content: space-between;
-}
-
-.footer-text{
-    display: flex;
-}
-
-
 
 .dot {
     width: 4px;
@@ -150,7 +144,7 @@ p {
 .text-white { color: var(--white); }
 .grey-text { color: var(--mid-grey); }
 
-/* Flexbox Helpers */
+/* Flexbox Helpers (already present and used) */
 .flex-row { display: flex; flex-direction: row; }
 .flex-col { display: flex; flex-direction: column; }
 .align-center { align-items: center; }
@@ -162,12 +156,14 @@ p {
 .gap-lg { gap: var(--spacing-lg); }
 .gap-xl { gap: var(--spacing-xl); }
 
-/* --- Media Queries --- */
+/* --- Media Queries (for main content grid) --- */
 @media screen and (min-width: 768px) {
     .content-grid > .card:nth-child(1),
     .content-grid > .card:nth-child(2),
     .content-grid > .card:nth-child(3) {
-        width: calc(33.33% - (var(--spacing-xl) * 2 / 3)); /* Adjust for gap */
+        /* Distribute space for 3 columns using flex-basis */
+        flex: 1 1 calc(33.33% - (2 * var(--spacing-xl) / 3));
+        max-width: calc(33.33% - (2 * var(--spacing-xl) / 3)); /* Ensure it doesn't grow too much */
     }
 
     .main-container {
