@@ -2,13 +2,14 @@
 .events-card .event-entry {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 16px;
 }
 
 .events-card .event-date-box {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: left;
     justify-content: space-between;
     gap: var(--spacing-sm);
     color: var(--mid-grey);
