@@ -2,44 +2,442 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Vyaguta</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./header.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- Core CSS files -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Component-specific CSS files -->
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="allocation.css">
+    <link rel="stylesheet" href="events.css">
+    <link rel="stylesheet" href="notice.css">
+    <link rel="stylesheet" href="table.css">
+    <link rel="stylesheet" href="worklog.css">
 </head>
 <body>
-    <header class="header-container">
-        <div class="header-content">
-            <div class="header-left">
-                <div class="logo-section">
-                    <span class="logo-icon"></span>
-                    <span class="logo-text">Vyaguta</span>
-                </div>
-                <nav class="nav-links">
-                    <a href="#" class="nav-item">People</a>
-                    <a href="#" class="nav-item">Teams</a>
-                    <a href="#" class="nav-item">Attendance</a>
-                    <a href="#" class="nav-item">JUMP</a>
-                    <a href="#" class="nav-item">Honor</a>
-                    <a href="#" class="nav-item">OKR</a>
-                </nav>
+    <!-- Header Section -->
+    <header>
+        <div class="header-left">
+            <div class="logo">
+                <img src="./img/Vyaguta.png" alt="Vyaguta Logo">
             </div>
-            <div class="header-right">
-                <div class="icon-group">
-                    <span class="icon"><i class="far fa-envelope"></i></span>
-                    <span class="icon"><i class="fas fa-link"></i></span>
-                    <span class="icon notification-icon">
-                        <i class="far fa-bell"></i>
-                        <span class="notification-dot"></span>
-                    </span>
-                </div>
-                <div class="user-profile">
-                    <img src="https://placehold.co/32x32/FF69B4/FFFFFF?text=P" alt="Profile Picture" class="profile-pic">
-                    <span class="username">Pratik Shrestha</span>
-                    <span class="dropdown-arrow">&#9660;</span> <!-- Unicode for a down arrow -->
-                </div>
+            <ul class="nav-links">
+                <li><a href="#">People</a></li>
+                <li><a href="#">Teams</a></li>
+                <li><a href="#">Attendance</a></li>
+                <li><a href="#">JUMP</a></li>
+                <li><a href="#">Honor</a></li>
+                <li><a href="#">OKR</a></li>
+            </ul>
+        </div>
+        <div class="header-right">
+            <div class="header-icon-box orange-bg">
+                <img src="./img/ask.png" alt="ask icon">
+            </div>
+            <div class="header-icon-box">
+                <img src="./img/ask-1.png" alt="link icon">
+            </div>
+            <div class="header-icon-box">
+                <img src="./img/Notice.png" alt="notification icon">
+            </div>
+            <div class="profile-section">
+                <img src="./img/Pratik.png" alt="profile picture">
+                <span class="profile-name">Pratik Shrestha</span>
+                <img src="./img/u_angle-down.png" alt="dropdown icon">
             </div>
         </div>
     </header>
 
+    <div class="main-container">
+        <div class="content-grid">
+            <!-- My Allocation Card -->
+            <div class="card allocation-card">
+                <div class="card-header">
+                    <h4>My Allocations</h4>
+                    <div class="badge-current">current</div>
+                </div>
+                <div class="card-body">
+                    <div class="allocation-summary">
+                        <div class="progress-ring">
+                            <div class="inner-circle">
+                                <div class="progress-number">40</div>
+                                <div class="progress-label">hrs/week</div>
+                            </div>
+                        </div>
+                        <div class="project-list-scroll">
+                            <div class="project-item">
+                                <span class="project-name">Project A</span>
+                                <span class="project-details"><b>Start date:</b> Oct 24, 2019</span>
+                                <span class="project-details"><b>Potential end date:</b> Mar 24, 2024 </span>
+                                <div class="role-section">
+                                    <div class="role-title">Senior Product Designer</div>
+                                    <div class="role-details">
+                                        <span class="hours">20 hrs/week</span>
+                                        <span class="tag">Learning</span>
+                                    </div>
+                                </div>
+                                <div class="appraisers-section">
+                                    <div class="appraisers-label">Appraisers:</div>
+                                    <div class="avatar-group">
+                                        <img src="./img/abhash.png" alt="Appraiser 1" class="avatar">
+                                        <img src="./img/Image.png" alt="Appraiser 2" class="avatar">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-item">
+                                <span class="project-name">Project A</span>
+                                <span class="project-details"><b>Start date:</b> Oct 24, 2019</span>
+                                <span class="project-details"><b>Potential end date:</b> Mar 24, 2024 </span>
+                                <div class="role-section">
+                                    <div class="role-title">Senior Product Designer</div>
+                                    <div class="role-details">
+                                        <span class="hours">20 hrs/week</span>
+                                        <span class="tag">Learning</span>
+                                    </div>
+                                </div>
+                                <div class="appraisers-section">
+                                    <div class="appraisers-label">Appraisers:</div>
+                                    <div class="avatar-group">
+                                        <img src="./img/abhash.png" alt="Appraiser 1" class="avatar">
+                                        <img src="./img/Image.png" alt="Appraiser 2" class="avatar">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class = "footer-text-container">
+                        <p class="footer-text">Last 30 days history of your attendance</p>
+                        <a class="footer-text">View history</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Events and Holidays Card -->
+            <div class="card events-card">
+                <div class="card-header">
+                    <h4>Upcoming events and holidays</h4>
+                </div>
+                <div class="card-body">
+                    <div class="event-entry">
+                        <div class="event-date-box">
+                            <span class="event-day">Wed</span>
+                            <span class="event-num">08</span>
+                            <span class="event-month">Jun</span>
+                        </div>
+                        <div class="event-info-box">
+                            <div class="event-title">Team Meeting with Google</div>
+                            <div class="badge-event-type"><span>Event</span></div>
+                        </div>
+                    </div>
+                    <hr class="card-divider">
+                    <div class="event-entry">
+                        <div class="event-date-box">
+                            <span class="event-day">Fri</span>
+                            <span class="event-num">11</span>
+                            <span class="event-month">Jun</span>
+                        </div>
+                        <div class="event-info-box">
+                            <div class="event-title grey-text">Mahashivarati</div>
+                            <div class="badge-holiday-type"><span>Holiday</span></div>
+                        </div>
+                    </div>
+                    <hr class="card-divider">
+                    <div class="event-entry">
+                        <div class="event-date-box">
+                            <span class="event-day">Wed</span>
+                            <span class="event-num">08</span>
+                            <span class="event-month">Jun</span>
+                        </div>
+                        <div class="event-info-box">
+                            <div class="event-title">Team Meeting with Google</div>
+                            <div class="badge-event-type"><span>Event</span></div>
+                        </div>
+                    </div>
+                    <hr class="card-divider">
+                    <div class="event-entry">
+                        <div class="event-date-box">
+                            <span class="event-day">Wed</span>
+                            <span class="event-num">08</span>
+                            <span class="event-month">Jun</span>
+                        </div>
+                        <div class="event-info-box">
+                            <div class="event-title">Team Meeting with Google</div>
+                            <div class="badge-event-type"><span>Event</span></div>
+                        </div>
+                    </div>
+                    <hr class="card-divider">
+                </div>
+            </div>
+
+            <!-- Notice Board Card -->
+            <div class="card notice-card">
+                <div class="card-header notice-header">
+                    <div class="header-title-group">
+                        <img src="./img/Notice.png" alt="megaphone icon">
+                        <h4>Notice Board</h4>
+                    </div>
+                    <div class="view-all-link">View All</div>
+                </div>
+                <div class="card-body">
+                    <div class="notice-item">
+                        <h5>New Project Launch</h5>
+                        <p class="grey-text">We are excited to announce the launch of our new project next week.</p>
+                    </div>
+                    <div class="notice-item">
+                        <h5>New Project Launch</h5>
+                        <p class="grey-text">We are excited to announce the launch of our new project next week.</p>
+                    </div>
+                    <div class="notice-item">
+                        <h5>New Project Launch</h5>
+                        <p class="grey-text">We are excited to announce the launch of our new project next week.</p>
+                    </div>
+                    <div class="notice-item">
+                        <h5>New Project Launch</h5>
+                        <p class="grey-text">We are excited to announce the launch of our new project next week.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Team Card -->
+            <div class="card team-card">
+                <div class="card-header">
+                    <div class="header-title-group">
+                        <h4>My Team</h4>
+                        <span class="text-light-grey">24 members</span>
+                    </div>
+                    <div class="team-header-info">
+                        <span class="text-mid-grey font-weight-600 font-size-md">Today</span>
+                        <span class="dot"></span>
+                        <span class="text-mid-grey font-weight-600 font-size-md">Fri, Aug 01</span>
+                        <div class="badge-alert-default">
+                            <img src="./img/fi_alert-triangle.png" alt="planned leave icon">
+                            <span class="font-size-md">8</span>
+                        </div>
+                        <div class="badge-holiday-type">
+                            <img src="./img/u_home-alt.png" alt="planned leave icon">
+                            <span class="font-size-md text-mid-grey">4</span>
+                        </div>
+                        <div class="badge-holiday-type">
+                            <img src="./img/u_building.png" alt="planned leave icon">
+                            <span class="font-size-md text-mid-grey">1</span>
+                        </div>
+                        <div class="badge-holiday-type">
+                            <img src="./img/u_angle-down.png" alt="planned leave icon">
+                            <span class="font-size-md text-mid-grey">0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <table class="team-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Attendance</th>
+                                <th>I am their</th>
+                                <th class="text-align-left">Allocations</th>
+                                <th class="padding-zero">Planned leaves</th>
+                                <th class="text-align-left">Pending/Missing</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="table-row-hover">
+                                <td>
+                                    <div class="profile-cell">
+                                        <img class="profile-pic" src="./img/Ellipse 9-2.png" alt="profile picture">
+                                        <div class="profile-details">
+                                            <span class="profile-name-text font-size-md">Harnoop Gaire</span>
+                                            <span class="profile-role-text font-size-sm text-mid-grey">Software Engineer</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <img class="table-icon" src="./img/u_building.png" alt="work from office icon">
+                                </td>
+                                <td class="text-mid-grey font-size-md">TM</td>
+                                <td>
+                                    <div class="allocation-cell">
+                                        <div class="allocation-hours">
+                                            <span class="font-size-9rem font-weight-500">40h</span>
+                                        </div>
+                                        <div class="text-light-grey font-size-md allocation-text-width">Vyaguta, Persimmon, Product Design</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="badge-leave-type">
+                                        <span class="font-size-md">1</span>
+                                        <img class="icon-16" src="./img/u_calendar-cross.png" alt="planned leave icon">
+                                    </div>
+                                </td>
+                                <td class="text-align-left">-</td>
+                            </tr>
+                            <tr class="table-row-hover">
+                                <td>
+                                    <div class="profile-cell">
+                                        <img class="profile-pic" src="./img/Ellipse 9-1.png" alt="profile picture">
+                                        <div class="profile-details">
+                                            <span class="profile-name-text font-size-md">Hekshith Giri</span>
+                                            <span class="profile-role-text font-size-sm text-mid-grey">Software Engineer</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <img class="table-icon" src="./img/u_home-alt.png" alt="work from office icon">
+                                </td>
+                                <td class="text-mid-grey font-size-md">TM</td>
+                                <td>
+                                    <div class="allocation-cell">
+                                        <div class="allocation-hours">
+                                            <span class="font-size-9rem font-weight-500">40h</span>
+                                        </div>
+                                        <div class="text-light-grey font-size-md allocation-text-width">Vyaguta, Persimmon, Product Design</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="badge-leave-type">
+                                        <span class="font-size-md">1</span>
+                                        <img class="icon-16" src="./img/u_calendar-cross.png" alt="planned leave icon">
+                                    </div>
+                                </td>
+                                <td class="text-align-left">-</td>
+                            </tr>
+                            <tr class="table-row-hover">
+                                <td>
+                                    <div class="profile-cell">
+                                        <img class="profile-pic" src="./img/Ellipse 9-3.png" alt="profile picture">
+                                        <div class="profile-details">
+                                            <span class="profile-name-text font-size-md">Rama Shrestha</span>
+                                            <span class="profile-role-text font-size-sm text-mid-grey">Senior Product Designer</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <img class="table-icon" src="./img/u_calendar-cross.png" alt="work from office icon">
+                                </td>
+                                <td class="text-mid-grey font-size-md">TM</td>
+                                <td>
+                                    <div class="allocation-cell">
+                                        <div class="allocation-hours">
+                                            <span class="font-size-9rem font-weight-500">40h</span>
+                                        </div>
+                                        <div class="text-light-grey font-size-md allocation-text-width">Vyaguta, Persimmon, Product Design</div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="badge-leave-type">
+                                        <span class="font-size-md">1</span>
+                                        <img class="icon-16" src="./img/u_calendar-cross.png" alt="planned leave icon">
+                                    </div>
+                                </td>
+                                <td class="text-align-left">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- My Worklog Card -->
+            <div class="card worklog-card">
+                <div class="card-header">
+                    <div class="header-title-group">
+                        <img class="icon-24" src="./img/u_building.png" alt="building">
+                        <div class="worklog-header-text">
+                            <h3 class="margin-top-xs">Worklog</h3>
+                            <p class="font-size-md">Friday, 12 August, 2022</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <table class="worklog-table">
+                        <thead>
+                            <tr class="border-bottom-grey">
+                                <th style="width: 25%;">Projects/Area/Guild/Pod</th>
+                                <th style="width: 20%;">Task</th>
+                                <th style="width: 35%;">Log</th>
+                                <th style="width: 25%;">Time (0h 0m)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <select name="project" id="project" class="form-select">
+                                        <option value="select" class="text-light-grey">Add Projects/Area/Guild/Pod</option>
+                                        <option value="vyaguta">Vyaguta</option>
+                                        <option value="pd">Product Design</option>
+                                        <option value="marcomm">Marketing and Communications</option>
+                                        <option value="sport">Sports Guild</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <select name="task" id="task" class="form-select">
+                                        <option value="task">Add task</option>
+                                        <option value="meeting">Meetings</option>
+                                        <option value="design">Design</option>
+                                        <option value="dev">Development</option>
+                                        <option value="qa">QA</option>
+                                        <option value="research">Research</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <textarea class="form-select" name="log" id="log" rows="5"></textarea>
+                                </td>
+                                <td>
+                                    <div class="time-input-group">
+                                        <input type="text" class="form-select time-input" name="time" id="time" placeholder="0h 0m">
+                                        <div class="icon-padding">
+                                            <img class="icon-24" src="https://placehold.co/24x24/cccccc/333333?text=X" alt="">
+                                        </div>
+                                        <div class="recurr-icon" title="Task not recurred">
+                                            <img src="https://placehold.co/24x24/cccccc/333333?text=R" alt="">
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td>
+                                    <select name="task" id="task" class="form-select">
+                                        <option value="task">Add task</option>
+                                        <option value="meeting">Meetings</option>
+                                        <option value="design">Design</option>
+                                        <option value="dev">Development</option>
+                                        <option value="qa">QA</option>
+                                        <option value="research">Research</option>
+                                    </select>
+                                </td>
+                                <td>
+                                    <textarea class="form-select disabled-textarea" name="log" id="log" rows="5" disabled></textarea>
+                                </td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <hr class="card-divider">
+                    <div class="total-duration-section">
+                        <span class="text-light-grey font-size-md">Total duration</span>
+                        <span class="font-size-xxxl font-weight-600">8h 0m</span>
+                    </div>
+                    <hr class="card-divider">
+                    <div class="cta-actions">
+                        <div class="button-group">
+                            <button class="btn btn-secondary">Save as draft</button>
+                            <button class="btn btn-primary">Submit</button>
+                        </div>
+                        <button class="btn btn-danger">Cancel request</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#" class="footer-tab font-size-md">Report Bug</a>
+            <a href="#" class="footer-tab font-size-md">Give Feedback</a>
+            <a href="#" class="footer-tab font-size-md">Release notes</a>
+        </div>
+    </footer>
 </body>
 </html>

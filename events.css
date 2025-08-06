@@ -2,7 +2,7 @@
 .events-card .event-entry {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+
 }
 
 .events-card .event-date-box {
@@ -32,6 +32,8 @@
     display: flex;
     flex-direction: column;
     gap: var(--spacing-xs);
+    padding-left: 16px;
+
 }
 
 .events-card .event-title {
