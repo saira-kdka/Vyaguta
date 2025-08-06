@@ -1,6 +1,7 @@
 /* --- Worklog Card Styles --- */
 .worklog-card {
     margin-bottom: 10px;
+    width: 100%;
 }
 
 .worklog-card .header-title-group {
