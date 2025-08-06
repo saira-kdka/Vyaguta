@@ -1,5 +1,59 @@
-.logo-icon {
-    width: 34.48px;
-    height: 34.48px;
-    background-image: url ('./img/Vyaguta.png');
+/* --- Header Styles --- */
+header {
+    background-color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md) 132px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+header .header-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .header-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+header .logo {
+    margin-right: var(--spacing-xl);
+}
+
+header .nav-links {
+    display: flex;
+    gap: var(--spacing-xl);
+    color: var(--mid-grey);
+}
+
+header .nav-links li {
+    height: auto;
+}
+
+header .profile-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    font-weight: 400;
+}
+
+header .header-icon-box {
+    height: 2.25rem;
+    width: 2.25rem;
+    border-radius: var(--border-radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--grey-10);
+}
+
+header .header-icon-box.orange-bg {
+    background-color: var(--orange-bg);
 }

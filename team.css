@@ -1,0 +1,132 @@
+/* --- Table Styles (for Team and Worklog) --- */
+.team-card {
+    width: 100%;
+}
+
+.team-card .header-title-group {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.team-card .team-header-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+}
+
+.team-card .badge-alert-default {
+    background-color: var(--orange);
+    color: var(--orange-bg);
+    padding: 4px 8px;
+    font-weight: 500;
+    border-radius: var(--border-radius-xl);
+    font-size: var(--font-size-sm);
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.team-card .badge-leave-type {
+    background-color: var(--purple-bg);
+    color: var(--purple);
+    padding: 4px 8px;
+    font-weight: 500;
+    border-radius: var(--border-radius-xl);
+    font-size: var(--font-size-sm);
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.team-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.team-table th, .team-table td {
+    padding: var(--spacing-md);
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--grey-20);
+}
+
+.team-table th {
+    font-weight: 500;
+    font-size: var(--font-size-md);
+    color: var(--dark-grey);
+}
+
+.team-table .text-align-left {
+    text-align: left;
+}
+
+.team-table .padding-zero {
+    padding: 0;
+}
+
+.team-table .table-row-hover:hover {
+    background-color: var(--grey-5);
+}
+
+.team-table .table-icon {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+}
+
+.team-table .profile-pic {
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+}
+
+.team-table .profile-cell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.team-table .profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.team-table .profile-name-text {
+    font-size: var(--font-size-md);
+    color: var(--text-color-heading);
+}
+
+.team-table .profile-role-text {
+    font-size: var(--font-size-sm);
+    color: var(--mid-grey);
+}
+
+.team-table .allocation-cell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.team-table .allocation-hours {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border-right: 1px solid var(--grey-20);
+    padding-right: var(--spacing-sm);
+}
+
+.team-table .allocation-text-width {
+    width: 230px;
+    text-align: left;
+}
+
+.team-table .icon-16 {
+    width: 16px;
+    height: 16px;
+}

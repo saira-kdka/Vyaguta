@@ -1,0 +1,31 @@
+/* --- Notice Board Styles --- */
+.notice-card {
+    background: linear-gradient(147deg, #102B7B 20.18%, rgba(25, 92, 120, 0.91) 60.54%, rgba(46, 204, 113, 0.71) 82.53%, #F5AF00 104.27%), #FFF;
+}
+
+.notice-card .notice-header {
+    color: var(--white);
+}
+
+.notice-card .header-title-group {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.notice-card .view-all-link {
+    text-decoration: underline;
+    font-size: var(--font-size-md);
+}
+
+.notice-card .notice-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 0.25rem;
+    border: 1px solid var(--text-color-heading);
+    background-color: var(--orange-bg);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: var(--spacing-sm);
+}

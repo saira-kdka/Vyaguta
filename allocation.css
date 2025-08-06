@@ -1,0 +1,148 @@
+/* --- Allocation Card Styles --- */
+.allocation-card .badge-current {
+    display: block;
+    padding: 4px 8px;
+    border-radius: var(--border-radius-xl);
+    font-size: var(--font-size-xs);
+    color: var(--white);
+    background-color: var(--primary-blue);
+}
+
+.allocation-card .allocation-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--grey-20);
+    padding-bottom: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.allocation-card .progress-ring {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #4CAF50 0deg 180deg, /* Green */
+        #2E4BC6 180deg 360deg /* Blue */
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.allocation-card .inner-circle {
+    width: 90px;
+    height: 90px;
+    background-color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.allocation-card .progress-number {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--text-color-heading);
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.allocation-card .progress-label {
+    font-size: 14px;
+    color: var(--text-mid-grey);
+    font-weight: 500;
+}
+
+.allocation-card .project-list-scroll {
+    height: 200px;
+    overflow-y: scroll;
+    width: 100%;
+    padding-left: var(--spacing-lg);
+}
+
+.allocation-card .project-item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--spacing-lg);
+}
+
+.allocation-card .project-name {
+    font-size: var(--font-size-lg);
+    font-weight: 500;
+    color: var(--primary-blue);
+}
+
+.allocation-card .project-details {
+    font-size: var(--font-size-sm);
+    color: var(--mid-grey);
+    margin-top: var(--spacing-sm);
+}
+
+.allocation-card .role-section {
+    margin: var(--spacing-md) 0;
+    color: var(--mid-grey);
+}
+
+.allocation-card .role-title {
+    font-size: var(--font-size-md);
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.allocation-card .role-details {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.allocation-card .hours {
+    font-weight: 600;
+}
+
+.allocation-card .tag {
+    background-color: var(--light-blue-bg);
+    color: var(--primary-blue);
+    padding: 4px 8px;
+    border-radius: var(--border-radius-xl);
+    font-weight: 500;
+    font-size: var(--font-size-sm);
+    width: fit-content;
+}
+
+.allocation-card .appraisers-section {
+    margin-top: var(--spacing-md);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.allocation-card .appraisers-label {
+    font-size: 14px;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.allocation-card .avatar-group {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.allocation-card .avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.allocation-footer-text {
+    font-size: var(--font-size-md);
+    color: var(--text-color-primary);
+}
