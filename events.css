@@ -1,0 +1,59 @@
+/* --- Events Card Styles --- */
+.events-card .event-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.events-card .event-date-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+    color: var(--mid-grey);
+    min-width: 60px;
+    border-right: 1px solid var(--grey-20);
+    padding-left: var(--spacing-sm);
+    padding-right: var(--spacing-lg);
+}
+
+.events-card .event-day,
+.events-card .event-month {
+    font-size: var(--font-size-sm);
+}
+
+.events-card .event-num {
+    font-size: large;
+    font-weight: 700;
+}
+
+.events-card .event-info-box {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.events-card .event-title {
+    color: var(--text-color-heading);
+}
+
+.events-card .badge-event-type {
+    background-color: var(--light-blue-bg);
+    color: var(--primary-blue);
+    padding: 4px 8px;
+    border-radius: var(--border-radius-xl);
+    font-weight: 500;
+    font-size: var(--font-size-sm);
+    width: fit-content;
+}
+
+.events-card .badge-holiday-type {
+    background-color: var(--grey-10);
+    color: var(--light-grey);
+    padding: 4px 8px;
+    font-weight: 500;
+    border-radius: var(--border-radius-xl);
+    font-size: var(--font-size-sm);
+    width: fit-content;
+}
