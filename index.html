@@ -55,70 +55,92 @@
         <div class="content-grid">
             <!-- My Allocation Card -->
             <div class="card allocation-card">
-                <div class="card-header">
-                    <h4>My Allocations</h4>
-                    <div class="badge-current">current</div>
+    <div class="card-header">
+        <h4>My Allocation</h4>
+        <div class="allocation-header-buttons">
+            <button class="allocation-button current-button">Current</button>
+            <!-- The 'Booking' button has been removed -->
+        </div>
+    </div>
+    <div class="card-body">
+        <div class="allocation-projects-summary">
+            <div class="progress-ring">
+                <div class="inner-circle">
+                    <div class="progress-number-small">40</div>
+                    <div class="progress-label-small">hrs/week</div>
                 </div>
-                <div class="card-body">
-                    <div class="allocation-summary">
-                        <div class="progress-ring">
-                            <div class="inner-circle">
-                                <div class="progress-number">40</div>
-                                <div class="progress-label">hrs/week</div>
-                            </div>
-                        </div>
-                        <div class="project-list-scroll">
-                            <div class="project-item">
-                                <span class="project-name">Project A</span>
-                                <span class="project-details"><b>Start date:</b> Oct 24, 2019</span>
-                                <span class="project-details"><b>Potential end date:</b> Mar 24, 2024 </span>
-                                <div class="role-section">
-                                    <div class="role-title">Senior Product Designer</div>
-                                    <div class="role-details">
-                                        <span class="hours">20 hrs/week</span>
-                                        <span class="tag">Learning</span>
-                                    </div>
-                                </div>
-                                <div class="appraisers-section">
-                                    <div class="appraisers-label">Appraisers:</div>
-                                    <div class="avatar-group">
-                                        <img src="./img/abhash.png" alt="Appraiser 1" class="avatar">
-                                        <img src="./img/Image.png" alt="Appraiser 2" class="avatar">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-item">
-                                <span class="project-name">Project A</span>
-                                <span class="project-details"><b>Start date:</b> Oct 24, 2019</span>
-                                <span class="project-details"><b>Potential end date:</b> Mar 24, 2024 </span>
-                                <div class="role-section">
-                                    <div class="role-title">Senior Product Designer</div>
-                                    <div class="role-details">
-                                        <span class="hours">20 hrs/week</span>
-                                        <span class="tag">Learning</span>
-                                    </div>
-                                </div>
-                                <div class="appraisers-section">
-                                    <div class="appraisers-label">Appraisers:</div>
-                                    <div class="avatar-group">
-                                        <img src="./img/abhash.png" alt="Appraiser 1" class="avatar">
-                                        <img src="./img/Image.png" alt="Appraiser 2" class="avatar">
-                                    </div>
-                                </div>
+            </div>
+            <div class="project-details-list">
+                <div class="project-entry">
+                    <span class="project-bullet green-bullet"></span>
+                    <div class="project-info">
+                        <span class="project-name">Vyaguta</span>
+                        <span class="project-meta">Start date: Oct 24, 2019</span>
+                        <span class="project-meta">Potential end date: Mar 24, 2024</span>
+                        <span class="project-role">Senior Product Designer &bull; <span class="hours">20 hrs/week</span> &bull; <span class="tag">Learning</span></span>
+                        <div class="appraisers-section">
+                            <span class="appraisers-label">Appraisers:</span>
+                            <div class="avatar-group">
+                                <img src="./img/abhash.png" alt="Appraiser 1" class="avatar-small">
+                                <img src="./img/Image.png" alt="Appraiser 2" class="avatar-small">
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="card-footer">
-                    <div class = "footer-text-container">
-                        <p class="footer-text">Last 30 days history of your attendance</p>
-                        <a class="footer-text">View history</a>
-                    </div>
-                    <div class="user-records">
-                        <div class></div>
+                <div class="project-entry">
+                    <span class="project-bullet blue-bullet"></span>
+                    <div class="project-info">
+                        <span class="project-name">Delphi: Automated Synthesis</span>
+                        <span class="project-meta">Start date: Oct 24, 2019</span>
+                        <span class="project-meta">End date: Feb 21, 2024</span>
+                        <span class="project-role">Team lead &bull; <span class="hours">20 hrs/week</span></span>
                     </div>
                 </div>
             </div>
+        </div>
+
+        <div class="allocation-stats-grid">
+            <div class="stat-box">
+                <span class="stat-value">38h 30m</span>
+                <span class="stat-label">Logged this week</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value">24</span>
+                <span class="stat-label">Worklogs pending</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value red-text">214</span>
+                <span class="stat-label">Attendance Missed</span>
+            </div>
+        </div>
+
+        <div class="attendance-history-section">
+            <span class="history-text">Last 30 days history of your attendance</span>
+            <a href="#" class="view-history-link">View history</a>
+        </div>
+
+        <div class="attendance-metrics-grid">
+            <div class="metric-box">
+                <img src="./img/Work Status Circle.png" alt="WFO icon" class="metric-icon">
+                <span class="metric-value">WFO 9:15 am</span>
+                <span class="metric-label">median clock-in time</span>
+            </div>
+            <div class="metric-box">
+                <span class="metric-value">10</span>
+                <span class="metric-label">Remote</span>
+            </div>
+            <div class="metric-box">
+                <span class="metric-value">5</span>
+                <span class="metric-label">WFO</span>
+            </div>
+            <div class="metric-box">
+                <span class="metric-value">2</span>
+                <span class="metric-label">Leaves</span>
+            </div>
+        </div>
+    </div>
+</div>
+
 
             <!-- Upcoming Events and Holidays Card -->
             <div class="card events-card">
@@ -181,7 +203,7 @@
             <div class="card notice-card">
                 <div class="card-header notice-header">
                     <div class="header-title-group">
-                        <img src="./img/Notice.png" alt="megaphone icon">
+                        <img src="./img/u_megaphone.png" alt="megaphone icon">
                         <h4>Notice Board</h4>
                     </div>
                     <div class="view-all-link">View All</div>

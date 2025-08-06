@@ -1,39 +1,60 @@
 /* --- Allocation Card Styles --- */
-.allocation-card .badge-current {
-    display: block;
-    padding: 4px 8px;
-    border-radius: var(--border-radius-xl);
-    font-size: var(--font-size-xs);
-    color: var(--white);
-    background-color: var(--primary-blue);
+/* --- Allocation Card Styles --- */
+.allocation-card .allocation-header-buttons {
+    display: flex;
+    border: 1px solid var(--grey-20);
+    border-radius: var(--border-radius-xl); /* Rounded pill shape for the button group */
+    overflow: hidden; /* Ensures inner buttons conform to rounded border */
 }
 
-.allocation-card .allocation-summary {
+.allocation-card .allocation-button {
+    padding: 6px 14px; /* Adjusted padding for buttons */
+    font-size: var(--font-size-md); /* Slightly larger font */
+    font-weight: 500;
+    color: var(--dark-grey);
+    background-color: var(--white);
+    border: none; /* Remove individual button borders */
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.allocation-card .allocation-button.current-button {
+    background-color: var(--primary-blue);
+    color: var(--white);
+}
+
+.allocation-card .allocation-button.booking-button:hover {
+    background-color: var(--grey-5);
+}
+
+.allocation-card .allocation-projects-summary {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid var(--grey-20);
+    align-items: flex-start; /* Aligns items to the top of the flex container */
+    gap: var(--spacing-lg); /* Space between the progress circle and project list */
     padding-bottom: var(--spacing-lg);
+    border-bottom: 1px solid var(--grey-20);
     margin-bottom: var(--spacing-lg);
 }
 
 .allocation-card .progress-ring {
     position: relative;
-    width: 260px;
-    height: 140px;
+    width: 100px; /* Defines the size of the outer circle */
+    height: 100px;
     border-radius: 50%;
+    /* Creates the two-tone circular progress effect */
     background: conic-gradient(
-        #4CAF50 0deg 180deg, /* Green */
-        #2E4BC6 180deg 360deg /* Blue */
+        #4CAF50 0deg 180deg, /* Green half */
+        #2E4BC6 180deg 360deg /* Blue half */
     );
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0; /* Prevents the circle from shrinking on smaller screens */
 }
 
 .allocation-card .inner-circle {
-    width: 90px;
-    height: 90px;
+    width: 70px; /* Defines the size of the inner white circle */
+    height: 70px;
     background-color: var(--white);
     border-radius: 50%;
     display: flex;
@@ -43,106 +64,209 @@
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
-.allocation-card .progress-number {
-    font-size: 48px;
+.allocation-card .progress-number-small {
+    font-size: 28px; /* Font size for the '40' inside the circle */
     font-weight: bold;
     color: var(--text-color-heading);
     line-height: 1;
-    margin-bottom: 5px;
+    margin-bottom: 2px;
 }
 
-.allocation-card .progress-label {
-    font-size: 14px;
-    color: var(--text-mid-grey);
+.allocation-card .progress-label-small {
+    font-size: 12px; /* Font size for 'hrs/week' */
+    color: var(--mid-grey);
     font-weight: 500;
 }
 
-.allocation-card .project-list-scroll {
-    height: 200px;
-    overflow-y: scroll;
-    width: 100%;
-    padding-left: var(--spacing-lg);
-}
-
-.allocation-card .project-item {
+.allocation-card .project-details-list {
+    flex-grow: 1; /* Allows this list to take up the remaining horizontal space */
     display: flex;
     flex-direction: column;
-    margin-bottom: var(--spacing-lg);
+    gap: var(--spacing-md); /* Vertical space between project entries */
+}
+
+.allocation-card .project-entry {
+    display: flex;
+    align-items: flex-start; /* Aligns the bullet with the top of the project text */
+    gap: var(--spacing-sm); /* Space between bullet and text */
+}
+
+.allocation-card .project-bullet {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0; /* Prevents the bullet from shrinking */
+    margin-top: 6px; /* Adjusts vertical alignment of the bullet */
+}
+
+.allocation-card .project-bullet.green-bullet {
+    background-color: var(--bullet-green);
+}
+
+.allocation-card .project-bullet.blue-bullet {
+    background-color: var(--bullet-blue);
+}
+
+.allocation-card .project-info {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--font-size-md);
 }
 
 .allocation-card .project-name {
     font-size: var(--font-size-lg);
     font-weight: 500;
-    color: var(--primary-blue);
+    color: var(--text-color-heading);
+    margin-bottom: var(--spacing-xs);
 }
 
-.allocation-card .project-details {
+.allocation-card .project-meta {
     font-size: var(--font-size-sm);
     color: var(--mid-grey);
-    margin-top: var(--spacing-sm);
+    margin-bottom: var(--spacing-xs);
 }
 
-.allocation-card .role-section {
-    margin: var(--spacing-md) 0;
-    color: var(--mid-grey);
+.allocation-card .project-role {
+    font-size: var(--font-size-sm);
+    color: var(--text-color-primary);
+    margin-bottom: var(--spacing-sm);
 }
 
-.allocation-card .role-title {
-    font-size: var(--font-size-md);
-    font-weight: 500;
-    margin-bottom: 4px;
-}
-
-.allocation-card .role-details {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: var(--spacing-sm);
-}
-
-.allocation-card .hours {
+.allocation-card .project-role .hours {
     font-weight: 600;
 }
 
 .allocation-card .tag {
     background-color: var(--light-blue-bg);
     color: var(--primary-blue);
-    padding: 4px 8px;
+    padding: 2px 6px; /* Smaller padding for the 'Learning' tag */
     border-radius: var(--border-radius-xl);
     font-weight: 500;
-    font-size: var(--font-size-sm);
+    font-size: var(--font-size-xs);
     width: fit-content;
+    display: inline-block; /* Allows it to sit inline with text */
+    margin-left: var(--spacing-xs); /* Space from 'hours' */
 }
 
 .allocation-card .appraisers-section {
-    margin-top: var(--spacing-md);
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: var(--spacing-sm);
+    margin-top: var(--spacing-xs);
 }
 
 .allocation-card .appraisers-label {
-    font-size: 14px;
-    color: #6c757d;
+    font-size: var(--font-size-sm);
+    color: var(--dark-grey);
     font-weight: 500;
 }
 
 .allocation-card .avatar-group {
     display: flex;
-    gap: var(--spacing-sm);
+    /* Uses negative margin to create the overlapping avatar effect */
+    margin-left: 8px; /* Initial offset for the group */
 }
 
-.allocation-card .avatar {
-    width: 32px;
-    height: 32px;
+.allocation-card .avatar-group img:not(:first-child) {
+    margin-left: -8px; /* Overlap amount for subsequent avatars */
+}
+
+.allocation-card .avatar-small {
+    width: 24px; /* Size of the appraiser avatars */
+    height: 24px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid var(--white);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--white); /* White border around avatars */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
 }
 
-.allocation-footer-text {
-    font-size: var(--font-size-md);
-    color: var(--text-color-primary);
+/* Allocation Stats Grid */
+.allocation-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates exactly 3 equal columns */
+    gap: var(--spacing-md);
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    border-top: 1px solid var(--grey-20); /* Top border for separation */
+    border-bottom: 1px solid var(--grey-20); /* Bottom border for separation */
+    margin-top: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.allocation-stats-grid .stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligns text to the left within each stat box */
+    gap: var(--spacing-xs);
+}
+
+.allocation-stats-grid .stat-value {
+    font-size: var(--font-size-xxl); /* Large font for the numerical values */
+    font-weight: 600;
+    color: var(--text-color-heading);
+}
+
+.allocation-stats-grid .stat-value.red-text {
+    color: var(--red-text-allocation); /* Specific red color for '214' */
+}
+
+.allocation-stats-grid .stat-label {
+    font-size: var(--font-size-sm);
+    color: var(--mid-grey);
+}
+
+/* Attendance History Section */
+.attendance-history-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.attendance-history-section .history-text {
+    font-size: var(--font-size-sm);
+    color: var(--mid-grey);
+}
+
+.attendance-history-section .view-history-link {
+    font-size: var(--font-size-sm);
+    color: var(--primary-blue);
+    text-decoration: underline;
+}
+
+/* Attendance Metrics Grid */
+.attendance-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Creates exactly 4 equal columns */
+    gap: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+}
+
+.attendance-metrics-grid .metric-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers content horizontally within each metric box */
+    gap: var(--spacing-xs);
+    padding: var(--spacing-md);
+    border: 1px solid var(--grey-15);
+    border-radius: var(--border-radius-md);
+    background-color: var(--grey-5);
+}
+
+.attendance-metrics-grid .metric-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--dark-grey); /* Default icon color */
+}
+
+.attendance-metrics-grid .metric-value {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--text-color-heading);
+}
+
+.attendance-metrics-grid .metric-label {
+    font-size: var(--font-size-sm);
+    color: var(--mid-grey);
+    text-align: center;
 }
