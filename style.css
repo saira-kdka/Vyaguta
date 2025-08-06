@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* style.css */
+
+/* this includes: colors, fonts, spacing, and border radii */
+:root {
+    /* font */
+    --vyaguta-font-primary: 'Inter', sans-serif;
+
+    /* core color palette */
+    --vyaguta-color-white: #ffffff;
+    --vyaguta-color-black: #000000;
+    --vyaguta-color-background-light: #F4F7F9; /* main background */
+
+    /* brand and accent colors */
+    --vyaguta-color-primary-blue-accent: #29B6F6; /* accent blue, e.g., for badges */
+    --vyaguta-color-accent-orange-bg: #FBF2D3; /* orange background for specific elements */
+    --vyaguta-color-accent-orange: #CF6D16; /* orange text/icon color */
+    --vyaguta-color-accent-green: #2ECC71; /* green for success/positive indicators */
+
+    /* gray palette */
+    --vyaguta-grey-lightest: #f6f6f6; /* very light grey */
+    --vyaguta-grey-lighter: #F2F2F2; /* lighter grey */
+    --vyaguta-grey-light: #E6E6E6; /* light grey for borders */
+    --vyaguta-grey-medium-light: #D2D2D2; /* medium-light grey */
+    --vyaguta-grey-medium: #B3B3B3; /* medium grey */
+    --vyaguta-grey-medium-dark: #999999; /* medium-dark grey */
+    --vyaguta-grey-dark: #737373; /* dark grey */
+    --vyaguta-grey-darker: #515151; /* darker grey */
+    --vyaguta-grey-darkest: #333333; /* darkest grey, for primary text */
+
+    /* typography scale */
+    --vyaguta-text-size-xs: 10px;
+    --vyaguta-text-size-sm: 12px;
+    --vyaguta-text-size-md: 14px; /* default font size for paragraphs */
+    --vyaguta-text-size-lg: 16px;
+    --vyaguta-text-size-xl: 18px;
+    --vyaguta-text-size-xxl: 20px;
+    --vyaguta-text-size-xxxl: 24px;
+
+    /* border radius scale */
+    --vyaguta-border-radius-xs: 2px;
+    --vyaguta-border-radius-sm: 4px;
+    --vyaguta-border-radius-md: 8px; /* standard radius */
+    --vyaguta-border-radius-lg: 16px;
+    --vyaguta-border-radius-xl: 24px;
+    --vyaguta-border-radius-xxl: 32px;
+
+    /* spacing scale (for margins and paddings) */
+    --vyaguta-spacing-xs: 4px;
+    --vyaguta-spacing-sm: 8px;
+    --vyaguta-spacing-md: 16px; /* standard padding/margin */
+    --vyaguta-spacing-lg: 24px;
+    --vyaguta-spacing-xl: 32px;
+    --vyaguta-spacing-xxl: 48px;
+}
+
+body {
+    background-color: var(--vyaguta-color-background-light);
+    font-family: var(--vyaguta-font-primary);
+    color: var(--vyaguta-grey-darkest);
+    font-size: var(--vyaguta-text-size-md); /* apply default text size */
+    line-height: 1.5; /* standard line height for readability */
+}
+
+h1 {
+    font-size: var(--vyaguta-text-size-xxxl);
+    font-weight: 600;
+}
+
+h2 {
+    font-size: var(--vyaguta-text-size-xxl);
+    font-weight: 600;
+}
+
+h3 {
+    font-size: var(--vyaguta-text-size-xl);
+    font-weight: 600;
+}
+
+h4 {
+    font-size: var(--vyaguta-text-size-lg);
+    font-weight: 600;
+}
+
+h5 {
+    font-size: var(--vyaguta-text-size-md);
+    font-weight: 600;
+}
+
+h6 {
+    font-size: var(--vyaguta-text-size-md);
+    font-weight: 600;
+}
+
+p {
+    font-size: var(--vyaguta-text-size-md);
+    font-weight: 400;
+    color: var(--vyaguta-grey-darker);
+}
+
+b {
+    font-weight: 600; /* bold text for emphasis */
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--vyaguta-grey-light);
+    margin: var(--vyaguta-spacing-md) 0;
+}
+
+/* layout and other styles */
+
+/* main content area */
+.app-div {
+    margin: 0 auto;
+    padding: var(--vyaguta-spacing-md);
+    max-width: 1200px; /* max-width for the main content */
+    width: auto; /* allows it to shrink on smaller screens */
+}
+
+/* grid container for */
+.content-grid {
+    gap: var(--vyaguta-spacing-md) var(--vyaguta-spacing-xl); /* vertical and horizontal gap */
+    flex-wrap: wrap; /* items wrap */
+    display: flex; 
+    align-items: flex-start; /* items to the top of their container */
+}
+
+/* generic card styling */
+.ui-card {
+    background-color: var(--vyaguta-color-white);
+    border-radius: var(--vyaguta-border-radius-md);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: var(--vyaguta-spacing-md); /* space between cards when stacked */
+    flex: 1; /* allow cards to grow and shrink */
+    min-width: 300px; /* minimum width before wrapping to next line */
+    box-sizing: border-box; /* include padding in element's total width and height */
+}
+
+.ui-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--vyaguta-spacing-md);
+    border-bottom: 1px solid var(--vyaguta-grey-lighter);
+}
+
+.ui-card-body {
+    padding: var(--vyaguta-spacing-md);
+}
+
+/* badge */
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+    border-radius: var(--vyaguta-border-radius-xl);
+    font-size: var(--vyaguta-text-size-xs);
+    color: var(--vyaguta-color-white);
+    background-color: var(--vyaguta-color-primary-blue-accent);
+    font-weight: 600;
+}
+
+/* --- layout utility classes (renamed for uniqueness and lowercase) --- */
+
+/* flexbox utilities */
+.flex-row { display: flex; flex-direction: row; }
+.flex-column { display: flex; flex-direction: column; }
+.align-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+
+/* margin utilities */
+.margin-top-xs { margin-top: var(--vyaguta-spacing-xs); }
+.margin-top-sm { margin-top: var(--vyaguta-spacing-sm); }
+.margin-top-md { margin-top: var(--vyaguta-spacing-md); }
+.margin-top-lg { margin-top: var(--vyaguta-spacing-lg); }
+.margin-top-xl { margin-top: var(--vyaguta-spacing-xl); }
+.margin-top-xxl { margin-top: var(--vyaguta-spacing-xxl); }
+
+.margin-bottom-xs { margin-bottom: var(--vyaguta-spacing-xs); }
+.margin-bottom-sm { margin-bottom: var(--vyaguta-spacing-sm); }
+.margin-bottom-md { margin-bottom: var(--vyaguta-spacing-md); }
+.margin-bottom-lg { margin-bottom: var(--vyaguta-spacing-lg); }
+.margin-bottom-xl { margin-bottom: var(--vyaguta-spacing-xl); }
+.margin-bottom-xxl { margin-bottom: var(--vyaguta-spacing-xxl); }
+
+.margin-left-xs { margin-left: var(--vyaguta-spacing-xs); }
+.margin-left-sm { margin-left: var(--vyaguta-spacing-sm); }
+.margin-left-md { margin-left: var(--vyaguta-spacing-md); }
+.margin-left-lg { margin-left: var(--vyaguta-spacing-lg); }
+.margin-left-xl { margin-left: var(--vyaguta-spacing-xl); }
+.margin-left-xxl { margin-left: var(--vyaguta-spacing-xxl); }
+
+.margin-right-xs { margin-right: var(--vyaguta-spacing-xs); }
+.margin-right-sm { margin-right: var(--vyaguta-spacing-sm); }
+.margin-right-md { margin-right: var(--vyaguta-spacing-md); }
+.margin-right-lg { margin-right: var(--vyaguta-spacing-lg); }
+.margin-right-xl { margin-right: var(--vyaguta-spacing-xl); }
+.margin-right-xxl { margin-right: var(--vyaguta-spacing-xxl); }
+
+/* padding utilities */
+.padding-left-xs { padding-left: var(--vyaguta-spacing-xs); }
+.padding-left-sm { padding-left: var(--vyaguta-spacing-sm); }
+.padding-left-md { padding-left: var(--vyaguta-spacing-md); }
+.padding-left-lg { padding-left: var(--vyaguta-spacing-lg); }
+.padding-left-xl { padding-left: var(--vyaguta-spacing-xl); }
+.padding-left-xxl { padding-left: var(--vyaguta-spacing-xxl); }
+
+.padding-right-xs { padding-right: var(--vyaguta-spacing-xs); }
+.padding-right-sm { padding-right: var(--vyaguta-spacing-sm); }
+.padding-right-md { padding-right: var(--vyaguta-spacing-md); }
+.padding-right-lg { padding-right: var(--vyaguta-spacing-lg); }
+.padding-right-xl { padding-right: var(--vyaguta-spacing-xl); }
+.padding-right-xxl { padding-right: var(--vyaguta-spacing-xxl); }
+
+.padding-top-xs { padding-top: var(--vyaguta-spacing-xs); }
+.padding-top-sm { padding-top: var(--vyaguta-spacing-sm); }
+.padding-top-md { padding-top: var(--vyaguta-spacing-md); }
+.padding-top-lg { padding-top: var(--vyaguta-spacing-lg); }
+.padding-top-xl { padding-top: var(--vyaguta-spacing-xl); }
+.padding-top-xxl { padding-top: var(--vyaguta-spacing-xxl); }
+
+.padding-bottom-xs { padding-bottom: var(--vyaguta-spacing-xs); }
+.padding-bottom-sm { padding-bottom: var(--vyaguta-spacing-sm); }
+.padding-bottom-md { padding-bottom: var(--vyaguta-spacing-md); }
+.padding-bottom-lg { padding-bottom: var(--vyaguta-spacing-lg); }
+.padding-bottom-xl { padding-bottom: var(--vyaguta-spacing-xl); }
+.padding-bottom-xxl { padding-bottom: var(--vyaguta-spacing-xxl); }
+
+/* border utilities */
+.border-all { border: 1px solid var(--vyaguta-grey-light); }
+.border-bottom-only { border-bottom: 1px solid var(--vyaguta-grey-light); }
+.border-right-only { border-right: 1px solid var(--vyaguta-grey-light); }
+.border-left-only { border-left: 1px solid var(--vyaguta-grey-light); }
+.border-top-only { border-top: 1px solid var(--vyaguta-grey-light); }
+
+/* --- responsive layout adjustments --- */
+/* default for smaller screens (mobile-first approach) */
+.content-grid > div:nth-child(1),
+.content-grid > div:nth-child(2),
+.content-grid > div:nth-child(3),
+.content-grid > div:nth-child(4),
+.content-grid > div:nth-child(5) {
+    width: 100%; /* full width on small screens */
+}
+
+@media screen and (min-width: 768px) {
+    .content-grid > div:nth-child(1),
+    .content-grid > div:nth-child(2),
+    .content-grid > div:nth-child(3) {
+        width: calc((100% - (2 * var(--vyaguta-spacing-xl))) / 3); /* three columns with gaps */
+    }
+
+    .app-container {
+        padding: var(--vyaguta-spacing-md) 132px; /* wider padding on larger screens */
+    }
+}
